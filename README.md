@@ -72,3 +72,9 @@ Step 3: Run Full Vulnerability Assessment (OpenVAS / GVM)
 bash
 terraform destroy -auto-approve
 Use o código com cuidado.
+5. Future Enhancements & Production Roadmap
+
+While this lab currently uses local Terraform state for rapid single-analyst provisioning and teardown, the architecture is designed to scale into a multi-engineer team workflow with the following planned upgrades:
+• Remote State Management (Amazon S3): Migrate terraform.tfstate to a versioned, AES-256 encrypted S3 bucket to centralize infrastructure state and prevent accidental data loss.
+• State Locking (Amazon DynamoDB): Implement a DynamoDB lock table (LockID) to prevent concurrent terraform apply executions from corrupting the state file.
+• CI/CD Security Pipeline (GitHub Actions): Automate terraform fmt, terraform validate, and static IaC security scanning (tfsec / Checkov) on every pull request before deployment.
