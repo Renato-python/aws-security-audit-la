@@ -6,5 +6,5 @@ private_subnet_cidr = "10.60.2.0/24"
 availability_zone   = "us-east-1a"
 instance_type       = "t3.small"
 root_volume_size    = 20
-analyst_public_ip   = "146.115.119.80/32"
+analyst_public_ip   = "50.199.206.251/32"
 
